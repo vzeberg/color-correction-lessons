@@ -1,49 +1,48 @@
-# КОЛОР — курс по цветокоррекции фотографий
+# КОЛОР — цветокоррекция фотографий
 
-Материалы Telegram-курса в форме учебного сайта: отдельные страницы, поиск по конспектам, записи, задания и прогресс.
+[Программа](https://vzeberg.github.io/color-correction-lessons/) · [Тренажёры](https://vzeberg.github.io/color-correction-lessons/trainers.html) · [Задания](https://vzeberg.github.io/color-correction-lessons/homework.html) · [Материалы](https://vzeberg.github.io/color-correction-lessons/resources.html) · [Словарь](https://vzeberg.github.io/color-correction-lessons/glossary.html)
 
-**[Открыть курс](https://vzeberg.github.io/color-correction-lessons/)** · **[Все задания](https://vzeberg.github.io/color-correction-lessons/homework.html)** · **[Видео и материалы](https://vzeberg.github.io/color-correction-lessons/resources.html)**
+Уроки по материалам Telegram-курса. Переключатель «Только оригинал» оставляет текст из сообщений. Авторские формулировки и нумерация сохранены, пояснения и учебные задания ChatGPT подписаны отдельно. Названия разделов служат для навигации.
 
-## Программа
+## Начало
 
-### Начало
+- [С чего начать и как проходить курс](https://vzeberg.github.io/color-correction-lessons/start.html)
 
-- [С чего начать и как проходить курс](https://vzeberg.github.io/color-correction-lessons/start.html) — Начало · ваша точка А.
+## Свет и исходник
 
-### Свет и исходник
+- [Исходник: свет и баланс белого](https://vzeberg.github.io/color-correction-lessons/lesson-01-source.html)
+- [Насмотренность и язык цвета](https://vzeberg.github.io/color-correction-lessons/color-language.html)
+- [Кожа и цветные рефлексы](https://vzeberg.github.io/color-correction-lessons/skin-reflections.html)
 
-- [Исходник: свет и баланс белого](https://vzeberg.github.io/color-correction-lessons/lesson-01-source.html) — Урок 1 преподавателя.
-- [Насмотренность и язык цвета](https://vzeberg.github.io/color-correction-lessons/color-language.html) — Тематический материал · основа.
-- [Кожа и цветные рефлексы](https://vzeberg.github.io/color-correction-lessons/skin-reflections.html) — Тематический материал · основа.
+## Инструменты и композиция
 
-### Инструменты и композиция
+- [Инструменты Lightroom: кривые и смешение](https://vzeberg.github.io/color-correction-lessons/lesson-02-lightroom.html)
+- [Много цветов. Одна логика.](https://vzeberg.github.io/color-correction-lessons/color-guide.html)
+- [Кадрирование и цветовые массы](https://vzeberg.github.io/color-correction-lessons/crop-color.html)
 
-- [Инструменты Lightroom: кривые и смешение](https://vzeberg.github.io/color-correction-lessons/lesson-02-lightroom.html) — Урок 2 преподавателя.
-- [Много цветов. Одна логика.](https://vzeberg.github.io/color-correction-lessons/color-guide.html) — Наглядный практикум.
-- [Кадрирование и цветовые массы](https://vzeberg.github.io/color-correction-lessons/crop-color.html) — Тематический материал · композиция.
+## Референсы и копирование
 
-### Референсы и копирование
+- [Копирование цвета: от референса к плану](https://vzeberg.github.io/color-correction-lessons/lesson-03-copying.html)
+- [RGB-кривые и нейтрализация оттенков](https://vzeberg.github.io/color-correction-lessons/rgb-curves.html)
+- [Плёночный цвет и осознанная практика](https://vzeberg.github.io/color-correction-lessons/film-color.html)
 
-- [Копирование цвета: от референса к плану](https://vzeberg.github.io/color-correction-lessons/lesson-03-copying.html) — Урок 3 преподавателя.
-- [RGB-кривые и нейтрализация оттенков](https://vzeberg.github.io/color-correction-lessons/rgb-curves.html) — Дополнение к уроку 3.
-- [Плёночный цвет и осознанная практика](https://vzeberg.github.io/color-correction-lessons/film-color.html) — Копирование цвета · Практика.
+## Кино, серия и свой стиль
 
-### Кино, серия и свой стиль
+- [Киногрейдинг и фотография в стиле Тарковского](https://vzeberg.github.io/color-correction-lessons/cinema-color.html)
+- [Чёрно-белая фотография и эстетика Provoke](https://vzeberg.github.io/color-correction-lessons/black-white.html)
+- [Свой стиль и итоги курса](https://vzeberg.github.io/color-correction-lessons/final.html)
 
-- [Киногрейдинг и фотография в стиле Тарковского](https://vzeberg.github.io/color-correction-lessons/cinema-color.html) — Кино · Цвет и композиция.
-- [Чёрно-белая фотография и эстетика Provoke](https://vzeberg.github.io/color-correction-lessons/black-white.html) — Чёрно-белая фотография · Серия.
-- [Свой стиль и итоги курса](https://vzeberg.github.io/color-correction-lessons/final.html) — Финальная работа.
+## Как проходить курс
 
-## Как пользоваться
+Выберите маршрут во введении. Закладки, место чтения, выполненные задания и самооценка хранятся в текущем браузере. Для офлайн-чтения сохраните HTML в одной папке. Для перехода к внешним источникам и видео нужен интернет.
 
-- На главной можно искать по тексту всех учебных разделов и заданий.
-- На странице темы — содержание, связанные записи, практика и переходы дальше.
-- На учебных страницах — схемы, сравнения одной сцены и интерактивные примеры: баланс белого, рефлексы, HSL, маски, композиция, плёнка и ЧБ.
-- В RGB-уроке — тренажёр трёх каналов и тональных диапазонов, 13 сравнений оттенков, локальная и общая нейтрализация, вопросы с объяснениями.
-- Иллюстрации созданы для объяснения материала; учебные экранные модели не воспроизводят алгоритмы Lightroom.
-- Отметки, закладки и самооценка сохраняются в localStorage этого браузера; на сервер не отправляются.
-- Каждая HTML-страница содержит свои стили и сценарии. Для чтения сохранённого комплекта без интернета оставьте файлы в одной папке. Записи и внешние ссылки требуют сети.
+Фотографии открываются для упражнений локально. Учебные преобразования экранных цветов могут отличаться от работы с RAW в Lightroom. Некоторые записи доступны через общую папку.
 
-Номера 1–3 относятся к занятиям преподавателя; тематические дополнения не получают выдуманной исходной нумерации. Тексты сопровождают записи и не являются расшифровками видео. Для ряда материалов исходник содержит только общую папку Drive; отсутствующие вложения перечислены отдельно. Точечные технические уточнения отмечены на страницах и снабжены источниками.
+## Фотографии для упражнений
 
-GitHub Pages публикует `docs` из ветки `main`. Существующая ссылка `color-guide.html` сохранена.
+- [Портрет у воды · Christopher Campbell](https://unsplash.com/photos/shallow-focus-photography-of-woman-outdoor-during-day-rDEOVtE7vOs)
+- [Горное озеро · Jonny Gios](https://unsplash.com/photos/mountain-landscape-reflected-in-a-calm-lake-IWhpMyaol8c)
+- [Трамвай в Лиссабоне · Dmitrii E.](https://unsplash.com/photos/a-classic-red-tram-waits-on-a-sunny-street-i-PKCBO5_iY)
+- [Ночная улица в Токио · mos design](https://unsplash.com/photos/a-night-scene-of-a-japanese-street-GEQQbFm2xpo)
+
+[Лицензия Unsplash](https://unsplash.com/license)
